@@ -1,0 +1,188 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #e8edf3;
+    color: #000000;
+    padding: 30px 15px;
+}
+
+.container {
+    max-width: 850px;
+    margin: auto;
+    background: white;
+    box-shadow: 0 5px 25px rgb(0, 0, 0);
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.header {
+    background: #faf9f9;
+    color: rgb(19, 253, 3);
+    padding: 35px;
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.photo img {
+    width: 150px;
+    height: 170px;
+    object-fit: cover;
+    border: 4px solid white;
+    border-radius: 10px;
+}
+
+.identity h1 {
+    font-size: 25px;
+    letter-spacing: 1px;
+}
+
+.identity h2 {
+    font-size: 21px;
+    margin-top: 5px;
+}
+
+.job {
+    margin-top: 12px;
+    color: #d5e6fa;
+}
+
+.section {
+    padding: 25px 35px;
+    border-bottom: 1px solid #e5e5e5;
+}
+
+.section h3 {
+    color: #17365D;
+    font-size: 19px;
+    border-left: 5px solid #03f90f;
+    padding-left: 12px;
+    margin-bottom: 18px;
+}
+
+.section p {
+    line-height: 1.7;
+}
+
+.informations {
+    margin-top: 15px;
+}
+
+/* Compétences */
+.skills {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.skill span {
+    font-weight: bold;
+}
+
+.bar {
+    background: #e4e9ef;
+    height: 9px;
+    border-radius: 10px;
+    margin-top: 8px;
+    overflow: hidden;
+}
+
+
+/* Valeurs indicatives, à ajuster selon ton niveau */
+.html {
+    width: 65%;
+}
+
+.css {
+    width: 55%;
+}
+
+.github {
+    width: 45%;
+}
+
+/* Projets */
+.project {
+    background: #f5f8fc;
+    padding: 18px;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    border-left: 4px solid #fffeff;
+}
+
+.project h4 {
+    color: #01fd01;
+    margin-bottom: 10px;
+}
+
+.tag {
+    display: inline-block;
+    background: #dceefa;
+    color: #17365D;
+    padding: 6px 12px;
+    border-radius: 20px;
+    margin-top: 12px;
+    font-size: 12px;
+}
+
+/* Formation */
+.formation h4 {
+    color: #17365D;
+    margin-bottom: 8px;
+}
+
+/* Contact */
+.contact a {
+    color: #007f9e;
+    text-decoration: none;
+}
+
+.contact a:hover {
+    text-decoration: underline;
+}
+
+/* Pied de page */
+footer {
+    background: #01fa0e;
+    color: white;
+    text-align: center;
+    padding: 18px;
+    font-size: 13px;
+}
+
+/* Téléphone */
+@media screen and (max-width: 600px) {
+
+    body {
+        padding: 10px;
+    }
+
+    .header {
+        flex-direction: column;
+        text-align: center;
+        padding: 25px 15px;
+    }
+
+    .identity h1 {
+        font-size: 21px;
+    }
+
+    .section {
+        padding: 22px 18px;
+    }
+
+    .skills {
+        grid-template-columns: 1fr;
+    }
+
+}
+p{
+    color: #000000;
+    font-weight: bold;
+}
